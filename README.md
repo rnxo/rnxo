@@ -51,7 +51,12 @@
  > [プロジェクト詳細]: https://github.com/lumi-app-project <br>
  > [アプリURL]: https://lumi-assistant-app.vercel.app/ <br>
 
-  ---
+### Quearts - 公式ホームページ
+> ボカロPとして活動しているQuearts様は、高校からの友人で誕生日プレゼントとして公式サイトをを作成しようと思って制作をしました！！
+> 初めて`Astro`というフレームワークを使用して公式サイトの制作しました
+> 現在は、サイトの保守と運用を担当しています。
+> [サイトURL](https://quearts-music.com/)
+> [githubリポジトリ](https://github.com/quearts-team/quearts-website)
 
   ## 💬 ひとこと
 
